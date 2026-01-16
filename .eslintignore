@@ -1,0 +1,8 @@
+/build/
+/config/
+/dist/
+/*.js
+/static/display/
+/src/components/colors/
+/src/pages/
+/src/route/
